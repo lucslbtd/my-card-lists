@@ -296,6 +296,82 @@ const CARDS = [
     ],
     ligaQuery: "Drowzee 210/198",
     mypQuery: "Drowzee 210/198"
+  },
+  {
+    id: "moltres-rocket-229",
+    name: "Moltres ex da Equipe Rocket",
+    setName: "Escarlate e Violeta — Rivais Predestinados",
+    setCode: "DRI PT",
+    number: "229/182",
+    rarity: "Ilustração Rara Especial (SAR)",
+    year: 2025,
+    type: "Fogo",
+    stage: "Básico",
+    hp: 220,
+    weakness: "Raio ×2",
+    resistance: "Luta -30",
+    retreat: "2 Energias",
+    illustrator: "AKIRA EGAWA",
+    image: "assets/cards/moltres-rocket-229.png",
+    glow: "rgba(239, 68, 68, 0.62)",
+    defaultPrice: 330.0,
+    tags: [
+      { label: "PT-BR", className: "badge-lang" }
+    ],
+    abilities: [
+      {
+        kind: "ataque",
+        name: "Cortina de Chamas",
+        damage: "110",
+        desc: "Durante o próximo turno do seu oponente, este Pokémon receberá 50 pontos de dano a menos de ataques (depois de aplicar Fraqueza e Resistência)."
+      },
+      {
+        kind: "ataque",
+        name: "Incineração do Mal",
+        damage: "Descarte",
+        desc: "Descarte uma Energia da Equipe Rocket deste Pokémon. Se fizer isto, descarte o Pokémon Ativo do seu oponente e todas as cartas ligadas a ele."
+      }
+    ],
+    ligaQuery: "Moltres ex da Equipe Rocket 229/182",
+    mypQuery: "Moltres ex da Equipe Rocket 229/182"
+  },
+  {
+    id: "mega-latias-ex-181",
+    name: "Mega Latias ex",
+    setName: "Megaevolução",
+    setCode: "MEG PT",
+    number: "181/132",
+    rarity: "Ilustração Rara Especial (SAR)",
+    year: 2025,
+    type: "Dragão",
+    stage: "Básico (Megaevolução ex)",
+    hp: 280,
+    weakness: "—",
+    resistance: "—",
+    retreat: "1 Energia",
+    illustrator: "AKIRA EGAWA",
+    image: "assets/cards/mega-latias-ex-181.png",
+    glow: "rgba(99, 102, 241, 0.6)",
+    defaultPrice: 150.0,
+    tags: [
+      { label: "PT-BR", className: "badge-lang" }
+    ],
+    abilities: [
+      {
+        kind: "ataque",
+        name: "Bombardear",
+        damage: "40",
+        desc: "Você pode trocar este Pokémon por 1 dos seus Pokémon no Banco."
+      },
+      {
+        kind: "ataque",
+        name: "Impulso Ilusório",
+        damage: "300",
+        desc: "Descarte todas as Energias deste Pokémon."
+      }
+    ],
+    ligaQuery: "Mega Latias ex 181/132",
+    mypQuery: "Mega Latias ex 181/132"
   }
 ];
 
