@@ -734,52 +734,30 @@ body.holo-enabled .holo-card-wrapper.is-tilting .holo-foil {
 .tile-price-row {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
-  padding: 0.65rem 0.85rem;
-  border-radius: var(--radius-md);
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.065);
-  margin-bottom: 0.8rem;
-}
-
-.price-range {
-  font-size: 1.02rem;
-  font-weight: 700;
-  color: var(--text);
-}
-
-.price-range.is-empty {
-  color: var(--text-soft);
-  font-size: 0.82rem;
-  font-weight: 500;
-}
-
-.price-updated-meta {
-  display: block;
-  font-size: 0.68rem;
-  color: var(--text-soft);
-  margin-top: 0.15rem;
+  justify-content: center;
+  margin-bottom: 0.6rem;
 }
 
 .liga-quick-link {
-  flex-shrink: 0;
+  width: 100%;
   display: inline-flex;
   align-items: center;
-  padding: 0.3rem 0.58rem;
-  border-radius: var(--radius-pill);
-  border: 1px solid rgba(167, 139, 250, 0.32);
-  background: rgba(167, 139, 250, 0.1);
+  justify-content: center;
+  padding: 0.56rem 0.85rem;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(167, 139, 250, 0.36);
+  background: rgba(167, 139, 250, 0.12);
   color: #ddd6fe;
-  font-size: 0.72rem;
+  font-size: 0.83rem;
   font-weight: 600;
   text-decoration: none;
   transition: all 0.2s ease;
 }
 
 .liga-quick-link:hover {
-  background: rgba(167, 139, 250, 0.22);
-  border-color: rgba(167, 139, 250, 0.55);
+  background: rgba(167, 139, 250, 0.24);
+  border-color: rgba(167, 139, 250, 0.6);
+  color: #f5f3ff;
 }
 
 .tile-actions {
@@ -955,58 +933,27 @@ body.holo-enabled .holo-card-wrapper.is-tilting .holo-foil {
 .modal-price-box {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  flex-wrap: wrap;
-  padding: 0.9rem 1rem;
-  border-radius: var(--radius-lg);
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid var(--border);
-}
-
-.mini-label {
-  display: block;
-  font-size: 0.72rem;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--text-muted);
-  margin-bottom: 0.15rem;
-}
-
-.price-big {
-  font-size: 1.15rem;
-  color: var(--text);
-}
-
-.price-big.is-empty {
-  font-size: 0.96rem;
-  color: var(--text-soft);
-  font-weight: 500;
-}
-
-.modal-market-links {
-  display: flex;
-  gap: 0.5rem;
-  flex-wrap: wrap;
 }
 
 .market-link {
   display: inline-flex;
   align-items: center;
-  padding: 0.45rem 0.8rem;
+  justify-content: center;
+  padding: 0.55rem 1.05rem;
   border-radius: var(--radius-pill);
-  border: 1px solid rgba(167, 139, 250, 0.35);
-  background: rgba(167, 139, 250, 0.1);
+  border: 1px solid rgba(167, 139, 250, 0.38);
+  background: rgba(167, 139, 250, 0.12);
   color: #ddd6fe;
-  font-size: 0.8rem;
+  font-size: 0.84rem;
   font-weight: 600;
   text-decoration: none;
   transition: all 0.2s ease;
 }
 
 .market-link:hover {
-  background: rgba(167, 139, 250, 0.2);
-  border-color: rgba(167, 139, 250, 0.6);
+  background: rgba(167, 139, 250, 0.24);
+  border-color: rgba(167, 139, 250, 0.62);
+  color: #f5f3ff;
 }
 
 .detail-grid {
