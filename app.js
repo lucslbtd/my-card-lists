@@ -124,6 +124,17 @@ const TRADE_CARDS = [
     ligaUrl: "https://www.ligapokemon.com.br/?view=cards/card&card=Gengar%28094%2F30%29&srsltid=AY6E961fkkbRcpbNIzsYP_hNT5s4Rluma1p_m3_HS37aPcdzNBmbcnN6"
   },
   {
+    id: "pikachu-promo-107",
+    name: "Pikachu ex",
+    setName: "Megaevolução — Promo 30 Anos",
+    setCode: "MEP PT",
+    number: "MEP 107",
+    image: "assets/cards/pikachu-promo-107.png",
+    glow: "rgba(250, 204, 21, 0.6)",
+    tags: [{ label: "PT-BR", className: "badge-lang" }],
+    ligaUrl: "https://www.ligapokemon.com.br/?view=cards/card&card=Pikachu%20ex%20(107%2F%E2%88%9E)&ed=MEP&num=107&srsltid=AY6E961ls80aVAQcScSYOqZzT2gNGsfx3PDYmZtdOdLV-ArIJpbIvxqT"
+  },
+  {
     id: "magikarp-classic-30c",
     name: "Magikarp",
     setName: "Coleção Clássica de 30 Anos",
