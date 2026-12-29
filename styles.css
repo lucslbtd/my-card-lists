@@ -598,7 +598,6 @@ h1, h2, h3 {
 /* Efeito holográfico 3D */
 .card-stage {
   perspective: 950px;
-  cursor: pointer;
   margin-bottom: 0.95rem;
 }
 
@@ -735,7 +734,7 @@ body.holo-enabled .holo-card-wrapper.is-tilting .holo-foil {
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 0.6rem;
+  margin-top: auto;
 }
 
 .liga-quick-link {

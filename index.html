@@ -37,7 +37,7 @@
           </button>
           <button type="button" class="list-tab" role="tab" aria-selected="false" data-list="trade">
             <span>Venda e Troca</span>
-            <span class="list-tab-count" id="countTrade">6</span>
+            <span class="list-tab-count" id="countTrade">5</span>
           </button>
         </nav>
       </div>
@@ -52,44 +52,6 @@
         Todas as imagens exibem as versões oficiais em português (<strong>PT-BR</strong>).
       </p>
     </footer>
-  </div>
-
-  <!-- Modal de Detalhes da Carta -->
-  <div class="modal-backdrop hidden" id="cardModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-panel">
-      <button type="button" class="modal-close" id="modalClose" aria-label="Fechar detalhes">
-        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
-          <path d="M18 6 6 18M6 6l12 12" stroke-linecap="round" />
-        </svg>
-      </button>
-
-      <div class="modal-body">
-        <div class="modal-visual">
-          <div class="holo-card-wrapper modal-card-size" id="modalHoloCard">
-            <div class="holo-card-inner">
-              <img id="modalImage" src="" alt="" />
-              <div class="holo-glare" aria-hidden="true"></div>
-              <div class="holo-foil" aria-hidden="true"></div>
-            </div>
-          </div>
-          <p class="modal-visual-hint">Passe o mouse ou arraste sobre a carta para ver o efeito holográfico.</p>
-        </div>
-
-        <div class="modal-info">
-          <div class="modal-badges" id="modalBadges"></div>
-          <h2 id="modalTitle"></h2>
-          <p class="modal-subtitle" id="modalSubtitle"></p>
-
-          <div class="modal-price-box">
-            <a id="linkLiga" href="#" target="_blank" rel="noopener noreferrer" class="market-link market-link-primary">Ver na LigaPokémon ↗</a>
-          </div>
-
-          <div class="detail-grid" id="modalSpecs"></div>
-
-          <div class="attacks-section" id="modalAbilities"></div>
-        </div>
-      </div>
-    </div>
   </div>
 
   <script src="app.js"></script>
