@@ -258,6 +258,44 @@ const CARDS = [
     ],
     ligaQuery: "Clefairy ex da Lilian 184/159",
     mypQuery: "Clefairy ex da Lilian 184/159"
+  },
+  {
+    id: "drowzee-210",
+    name: "Drowzee",
+    setName: "Escarlate e Violeta",
+    setCode: "SVI PT",
+    number: "210/198",
+    rarity: "Ilustração Rara (IR)",
+    year: 2023,
+    type: "Psíquico",
+    stage: "Básico",
+    hp: 70,
+    weakness: "Escuridão ×2",
+    resistance: "Luta -30",
+    retreat: "1 Energia",
+    illustrator: "Tomokazu Komiya",
+    image: "assets/cards/drowzee-210.png",
+    glow: "rgba(251, 146, 60, 0.58)",
+    defaultPrice: 160.0,
+    tags: [
+      { label: "PT-BR", className: "badge-lang" }
+    ],
+    abilities: [
+      {
+        kind: "ataque",
+        name: "Dormir à Força",
+        damage: "",
+        desc: "Seu oponente escolhe 1 dos Pokémon no Banco dele e troca-o pelo Pokémon Ativo dele. O novo Pokémon Ativo agora está Adormecido."
+      },
+      {
+        kind: "ataque",
+        name: "Tapinha",
+        damage: "30",
+        desc: ""
+      }
+    ],
+    ligaQuery: "Drowzee 210/198",
+    mypQuery: "Drowzee 210/198"
   }
 ];
 
