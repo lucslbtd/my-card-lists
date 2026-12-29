@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lista de Cartas Desejadas — Pokémon TCG (PT-BR)</title>
-  <meta name="description" content="Minha lista pessoal de cartas desejadas de Pokémon TCG em português (PT-BR) com imagens oficiais e efeito holográfico 3D." />
+  <title>Minhas Listas — Pokémon TCG (PT-BR)</title>
+  <meta name="description" content="Minhas listas pessoais de cartas desejadas e cartas para venda e troca de Pokémon TCG em português (PT-BR)." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -25,10 +25,21 @@
             <span></span>
           </div>
           <div>
-            <p class="eyebrow">Coleção Pessoal · Pokémon TCG · PT-BR</p>
-            <h1>Lista de Cartas Desejadas</h1>
+            <p class="eyebrow" id="pageEyebrow">Coleção Pessoal · Pokémon TCG · PT-BR</p>
+            <h1 id="pageTitle">Lista de Cartas Desejadas</h1>
           </div>
         </div>
+
+        <nav class="list-switcher" role="tablist" aria-label="Alternar lista de cartas">
+          <button type="button" class="list-tab active" role="tab" aria-selected="true" data-list="wishlist">
+            <span>Desejadas</span>
+            <span class="list-tab-count" id="countWishlist">10</span>
+          </button>
+          <button type="button" class="list-tab" role="tab" aria-selected="false" data-list="trade">
+            <span>Venda e Troca</span>
+            <span class="list-tab-count" id="countTrade">6</span>
+          </button>
+        </nav>
       </div>
     </header>
 

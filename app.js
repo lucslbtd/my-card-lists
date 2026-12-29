@@ -1,4 +1,4 @@
-const CARDS = [
+const WISHLIST_CARDS = [
   {
     id: "gengar-ex-154",
     name: "Gengar ex",
@@ -375,6 +375,243 @@ const CARDS = [
   }
 ];
 
+const TRADE_CARDS = [
+  {
+    id: "gengar-classic-30c",
+    name: "Gengar",
+    setName: "Coleção Clássica de 30 Anos",
+    setCode: "30C-C PT",
+    number: "94/102",
+    rarity: "Coleção Clássica (30 Anos)",
+    year: 2026,
+    type: "Psíquico",
+    stage: "Estágio 2 (Evolui de Haunter)",
+    hp: 130,
+    weakness: "Escuridão ×2",
+    resistance: "Incolor -20",
+    retreat: "0",
+    illustrator: "Takashi Yamaguchi",
+    image: "assets/cards/gengar-classic-30c.png",
+    glow: "rgba(168, 85, 247, 0.65)",
+    defaultPrice: 170.0,
+    tags: [
+      { label: "PT-BR", className: "badge-lang" }
+    ],
+    abilities: [
+      {
+        kind: "pokebody",
+        name: "Catástrofe",
+        damage: "",
+        desc: "Quando Gengar é seu Pokémon Ativo, se qualquer Pokémon do seu oponente for Nocauteado, coloque esse Pokémon na Zona Perdida em vez de descartá-lo. (Descarte todos os cards ligados a esse Pokémon.)"
+      },
+      {
+        kind: "ataque",
+        name: "Arremesso na Escuridão",
+        damage: "",
+        desc: "Veja a mão do seu oponente e escolha um número de Pokémon que encontrar até o número de Energias Psíquicas ligadas a Gengar. Coloque os Pokémon escolhidos na Zona Perdida."
+      },
+      {
+        kind: "ataque",
+        name: "Queda Amaldiçoada",
+        damage: "4 marc.",
+        desc: "Coloque 4 marcadores de danos nos Pokémon do seu oponente do jeito que desejar."
+      }
+    ],
+    ligaQuery: "Gengar 94/102 30C",
+    mypQuery: "Gengar 94/102 30 Anos"
+  },
+  {
+    id: "pikachu-promo-107",
+    name: "Pikachu ex",
+    setName: "Megaevolução — Promo 30 Anos",
+    setCode: "MEP PT",
+    number: "MEP 107",
+    rarity: "Promocional Estrela Preta · 30 Anos",
+    year: 2026,
+    type: "Raio",
+    stage: "Básico",
+    hp: 190,
+    weakness: "Luta ×2",
+    resistance: "—",
+    retreat: "1 Energia",
+    illustrator: "YOSHIROTTEN",
+    image: "assets/cards/pikachu-promo-107.png",
+    glow: "rgba(250, 204, 21, 0.6)",
+    defaultPrice: 180.0,
+    tags: [
+      { label: "PT-BR", className: "badge-lang" }
+    ],
+    abilities: [
+      {
+        kind: "ataque",
+        name: "Desfile Pikachu",
+        damage: "",
+        desc: "Procure por qualquer número de Pokémon Básicos no seu baralho e coloque-os no seu Banco. Em seguida, embaralhe o seu baralho."
+      },
+      {
+        kind: "ataque",
+        name: "Relâmpago",
+        damage: "200",
+        desc: "Descarte todas as Energias deste Pokémon."
+      }
+    ],
+    ligaQuery: "Pikachu ex MEP 107",
+    mypQuery: "Pikachu ex 107"
+  },
+  {
+    id: "magikarp-classic-30c",
+    name: "Magikarp",
+    setName: "Coleção Clássica de 30 Anos",
+    setCode: "30C-C PT",
+    number: "203/193",
+    rarity: "Coleção Clássica (30 Anos)",
+    year: 2026,
+    type: "Água",
+    stage: "Básico",
+    hp: 30,
+    weakness: "Raio ×2",
+    resistance: "—",
+    retreat: "1 Energia",
+    illustrator: "Shinji Kanda",
+    image: "assets/cards/magikarp-classic-30c.png",
+    glow: "rgba(249, 115, 22, 0.58)",
+    defaultPrice: 297.0,
+    tags: [
+      { label: "PT-BR", className: "badge-lang" }
+    ],
+    abilities: [
+      {
+        kind: "ataque",
+        name: "Borrifador Experiente",
+        damage: "10+",
+        desc: "Jogue 2 moedas. Se as duas saírem cara, este ataque causará 20 pontos de dano a mais."
+      }
+    ],
+    ligaQuery: "Magikarp 203/193 30C",
+    mypQuery: "Magikarp 203/193 30 Anos"
+  },
+  {
+    id: "morpeko-ex-117",
+    name: "Morpeko ex",
+    setName: "Megaevolução — Escuridão Absoluta (ME05)",
+    setCode: "PBL PT",
+    number: "117/084",
+    rarity: "Ilustração Rara Especial (SAR)",
+    year: 2026,
+    type: "Escuridão",
+    stage: "Básico",
+    hp: 180,
+    weakness: "Planta ×2",
+    resistance: "—",
+    retreat: "1 Energia",
+    illustrator: "NC Empire",
+    image: "assets/cards/morpeko-ex-117.png",
+    glow: "rgba(244, 63, 94, 0.6)",
+    defaultPrice: 120.0,
+    tags: [
+      { label: "PT-BR", className: "badge-lang" }
+    ],
+    abilities: [
+      {
+        kind: "ataque",
+        name: "Comprando e Rodando",
+        damage: "",
+        desc: "Embaralhe a sua mão no seu baralho. Em seguida, compre 6 cartas."
+      },
+      {
+        kind: "ataque",
+        name: "Detonador Voraz",
+        damage: "40+",
+        desc: "Este ataque causa 40 pontos de dano a mais para cada contador de dano neste Pokémon."
+      }
+    ],
+    ligaQuery: "Morpeko ex 117/084",
+    mypQuery: "Morpeko ex 117"
+  },
+  {
+    id: "misty-classic-30c",
+    name: "Misty",
+    setName: "Coleção Clássica de 30 Anos",
+    setCode: "30C-C PT",
+    number: "18/132",
+    rarity: "Coleção Clássica (30 Anos)",
+    year: 2026,
+    type: "Treinador",
+    stage: "Treinador",
+    hp: "—",
+    weakness: "—",
+    resistance: "—",
+    retreat: "—",
+    illustrator: "Ken Sugimori",
+    image: "assets/cards/misty-classic-30c.png",
+    glow: "rgba(56, 189, 248, 0.55)",
+    defaultPrice: 35.0,
+    tags: [
+      { label: "PT-BR", className: "badge-lang" }
+    ],
+    abilities: [
+      {
+        kind: "efeito",
+        name: "Efeito",
+        damage: "",
+        desc: "Descarte 2 das outras cartas da sua mão para jogar esta carta. Se o ataque deste turno causar dano ao Pokémon Defensor (depois de aplicar Fraqueza e Resistência), e se o Pokémon atacante tem a palavra \"Misty\" no seu nome, o ataque causa 20 pts. de dano adicionais ao Pokémon Defensor."
+      }
+    ],
+    ligaQuery: "Misty 18/132 30C",
+    mypQuery: "Misty 18/132 30 Anos"
+  },
+  {
+    id: "barganha-surge-185",
+    name: "Barganha do Ten. Surge",
+    setName: "Megaevolução",
+    setCode: "MEG PT",
+    number: "185/132",
+    rarity: "Ilustração Rara Especial (SAR)",
+    year: 2025,
+    type: "Apoiador (Treinador)",
+    stage: "Apoiador",
+    hp: "—",
+    weakness: "—",
+    resistance: "—",
+    retreat: "—",
+    illustrator: "osare",
+    image: "assets/cards/barganha-surge-185.png",
+    glow: "rgba(74, 222, 128, 0.55)",
+    defaultPrice: 50.0,
+    tags: [
+      { label: "PT-BR", className: "badge-lang" }
+    ],
+    abilities: [
+      {
+        kind: "efeito",
+        name: "Efeito",
+        damage: "",
+        desc: "Pergunte ao seu oponente se cada jogador pode pegar uma carta de Prêmio. Se sim, cada jogador pegará uma carta de Prêmio. Se não, você comprará 4 cartas."
+      }
+    ],
+    ligaQuery: "Barganha do Ten. Surge 185/132",
+    mypQuery: "Barganha do Ten. Surge 185/132"
+  }
+];
+
+const LISTS = {
+  wishlist: {
+    hash: "#desejadas",
+    eyebrow: "Coleção Pessoal · Pokémon TCG · PT-BR",
+    title: "Lista de Cartas Desejadas",
+    cards: WISHLIST_CARDS
+  },
+  trade: {
+    hash: "#venda-e-troca",
+    eyebrow: "Disponíveis · Pokémon TCG · PT-BR",
+    title: "Cartas para Venda e Troca",
+    cards: TRADE_CARDS
+  }
+};
+
+const ALL_CARDS = [...WISHLIST_CARDS, ...TRADE_CARDS];
+let activeListKey = window.location.hash === "#venda-e-troca" ? "trade" : "wishlist";
+
 let activeModalCardId = null;
 
 function formatBRL(value) {
@@ -425,11 +662,43 @@ function bindTiltEffect(wrapper) {
   wrapper.addEventListener("pointercancel", reset);
 }
 
+function getTagLabel(kind) {
+  if (kind === "habilidade") return "Habilidade";
+  if (kind === "pokebody") return "Poké-BODY";
+  if (kind === "efeito") return "Efeito";
+  return "Ataque";
+}
+
+function updateListHeader() {
+  const current = LISTS[activeListKey];
+  document.getElementById("pageEyebrow").textContent = current.eyebrow;
+  document.getElementById("pageTitle").textContent = current.title;
+  document.getElementById("countWishlist").textContent = String(WISHLIST_CARDS.length);
+  document.getElementById("countTrade").textContent = String(TRADE_CARDS.length);
+
+  document.querySelectorAll(".list-tab").forEach((btn) => {
+    const isActive = btn.dataset.list === activeListKey;
+    btn.classList.toggle("active", isActive);
+    btn.setAttribute("aria-selected", String(isActive));
+  });
+}
+
+function setActiveList(listKey, updateHash = true) {
+  if (!LISTS[listKey]) return;
+  activeListKey = listKey;
+  if (updateHash && window.location.hash !== LISTS[listKey].hash) {
+    history.replaceState(null, "", LISTS[listKey].hash);
+  }
+  updateListHeader();
+  renderCards();
+}
+
 function renderCards() {
   const grid = document.getElementById("cardGrid");
+  const cards = LISTS[activeListKey].cards;
   grid.innerHTML = "";
 
-  CARDS.forEach((card) => {
+  cards.forEach((card) => {
     const tile = document.createElement("article");
     tile.className = "tcg-tile";
     tile.style.setProperty("--card-glow", card.glow);
@@ -502,7 +771,7 @@ function renderCards() {
 }
 
 function openModal(cardId) {
-  const card = CARDS.find((c) => c.id === cardId);
+  const card = ALL_CARDS.find((c) => c.id === cardId);
   if (!card) return;
   activeModalCardId = cardId;
 
@@ -535,7 +804,7 @@ function openModal(cardId) {
       <div class="ability-card">
         <div class="ability-header">
           <div class="ability-name">
-            <span class="ability-tag ${ab.kind}">${ab.kind === "habilidade" ? "Habilidade" : "Ataque"}</span>
+            <span class="ability-tag ${ab.kind}">${getTagLabel(ab.kind)}</span>
             ${ab.name}
           </div>
           ${ab.damage ? `<span class="ability-dmg mono">${ab.damage}</span>` : ""}
@@ -557,6 +826,15 @@ function closeModal() {
 }
 
 function initEvents() {
+  document.querySelectorAll(".list-tab").forEach((btn) => {
+    btn.addEventListener("click", () => setActiveList(btn.dataset.list));
+  });
+
+  window.addEventListener("hashchange", () => {
+    const key = window.location.hash === "#venda-e-troca" ? "trade" : "wishlist";
+    if (key !== activeListKey) setActiveList(key, false);
+  });
+
   document.getElementById("modalClose").addEventListener("click", closeModal);
   document.getElementById("cardModal").addEventListener("click", (e) => {
     if (e.target.id === "cardModal") closeModal();
@@ -571,5 +849,6 @@ function initEvents() {
   bindTiltEffect(document.getElementById("modalHoloCard"));
 }
 
+updateListHeader();
 renderCards();
 initEvents();
