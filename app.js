@@ -220,6 +220,82 @@ const CARDS = [
     ],
     ligaQuery: "Mewtwo SVP 052",
     mypQuery: "Mewtwo 052"
+  },
+  {
+    id: "clefairy-lilian-184",
+    name: "Clefairy ex da Lílian",
+    setName: "Escarlate e Violeta — Amigos de Jornada",
+    setCode: "JTG PT",
+    number: "184/159",
+    rarity: "Ilustração Rara Especial (SAR)",
+    year: 2025,
+    type: "Psíquico",
+    stage: "Básico",
+    hp: 190,
+    weakness: "Metal ×2",
+    resistance: "—",
+    retreat: "1 Energia",
+    illustrator: "Susumu Maeya",
+    image: "assets/cards/clefairy-lilian-184.png",
+    glow: "rgba(74, 222, 128, 0.52)",
+    defaultPrice: 330.0,
+    tags: [
+      { label: "PT-BR", className: "badge-lang" }
+    ],
+    abilities: [
+      {
+        kind: "habilidade",
+        name: "Zona de Fadas",
+        damage: "",
+        desc: "A Fraqueza de cada um dos Pokémon Dragão do seu oponente em jogo agora é Psíquico. (Aplique Fraqueza de ×2.)"
+      },
+      {
+        kind: "ataque",
+        name: "Cântico da Lua Cheia",
+        damage: "20+",
+        desc: "Este ataque causa 20 pontos de dano a mais para cada Pokémon no Banco (seus e do seu oponente)."
+      }
+    ],
+    ligaQuery: "Clefairy ex da Lilian 184/159",
+    mypQuery: "Clefairy ex da Lilian 184/159"
+  },
+  {
+    id: "zoroark-n-185",
+    name: "Zoroark ex do N",
+    setName: "Escarlate e Violeta — Amigos de Jornada",
+    setCode: "JTG PT",
+    number: "185/159",
+    rarity: "Ilustração Rara Especial (SAR)",
+    year: 2025,
+    type: "Escuridão",
+    stage: "Estágio 1 (Evolui de Zorua do N)",
+    hp: 280,
+    weakness: "Planta ×2",
+    resistance: "—",
+    retreat: "2 Energias",
+    illustrator: "Megumi Mizutani",
+    image: "assets/cards/zoroark-n-185.png",
+    glow: "rgba(248, 113, 113, 0.5)",
+    defaultPrice: 250.0,
+    tags: [
+      { label: "PT-BR", className: "badge-lang" }
+    ],
+    abilities: [
+      {
+        kind: "habilidade",
+        name: "Troca",
+        damage: "",
+        desc: "Você deve descartar uma carta da sua mão para usar esta Habilidade. Uma vez durante o seu turno, você poderá comprar 2 cartas."
+      },
+      {
+        kind: "ataque",
+        name: "Curinga Noturno",
+        damage: "Copia",
+        desc: "Escolha 1 dos ataques dos seus Pokémon do N no Banco e use-o como este ataque."
+      }
+    ],
+    ligaQuery: "Zoroark ex do N 185/159",
+    mypQuery: "Zoroark ex do N 185/159"
   }
 ];
 
