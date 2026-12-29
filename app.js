@@ -22,17 +22,6 @@ const WISHLIST_CARDS = [
     ligaUrl: "https://www.ligapokemon.com.br/?view=cards/search&card=Sylveon%20ex%20153%2F128"
   },
   {
-    id: "mega-darkrai-ex-116",
-    name: "Mega Darkrai ex",
-    setName: "Megaevolução — Escuridão Absoluta (ME05)",
-    setCode: "PBL PT",
-    number: "116/084",
-    image: "assets/cards/mega-darkrai-ex-116.png",
-    glow: "rgba(132, 204, 22, 0.45)",
-    tags: [{ label: "PT-BR", className: "badge-lang" }],
-    ligaUrl: "https://www.ligapokemon.com.br/?view=cards/search&card=Mega%20Darkrai%20ex%20116%2F084"
-  },
-  {
     id: "mega-greninja-ex-116",
     name: "Mega Greninja ex",
     setName: "Megaevolução — Caos Ascendente (ME04)",
