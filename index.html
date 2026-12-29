@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lista de Cartas Desejadas — Pokémon TCG (PT-BR)</title>
+  <meta name="description" content="Minha lista pessoal de cartas desejadas de Pokémon TCG em português (PT-BR) com imagens oficiais e efeito holográfico 3D." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="holo-enabled">
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-purple"></div>
+    <div class="ambient-orb orb-cyan"></div>
+    <div class="ambient-orb orb-pink"></div>
+  </div>
+
+  <div class="app-shell">
+    <header class="site-header">
+      <div class="header-top">
+        <div class="brand">
+          <div class="pokeball-mark" aria-hidden="true">
+            <span></span>
+          </div>
+          <div>
+            <p class="eyebrow">Coleção Pessoal · Pokémon TCG · PT-BR</p>
+            <h1>Lista de Cartas Desejadas</h1>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="card-grid" id="cardGrid" aria-live="polite"></section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Todas as imagens exibem as versões oficiais em português (<strong>PT-BR</strong>).
+      </p>
+    </footer>
+  </div>
+
+  <!-- Modal de Detalhes da Carta -->
+  <div class="modal-backdrop hidden" id="cardModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Fechar detalhes">
+        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
+          <path d="M18 6 6 18M6 6l12 12" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <div class="modal-body">
+        <div class="modal-visual">
+          <div class="holo-card-wrapper modal-card-size" id="modalHoloCard">
+            <div class="holo-card-inner">
+              <img id="modalImage" src="" alt="" />
+              <div class="holo-glare" aria-hidden="true"></div>
+              <div class="holo-foil" aria-hidden="true"></div>
+            </div>
+          </div>
+          <p class="modal-visual-hint">Passe o mouse ou arraste sobre a carta para ver o efeito holográfico.</p>
+        </div>
+
+        <div class="modal-info">
+          <div class="modal-badges" id="modalBadges"></div>
+          <h2 id="modalTitle"></h2>
+          <p class="modal-subtitle" id="modalSubtitle"></p>
+
+          <div class="modal-price-box">
+            <strong class="mono price-big" id="modalPriceDisplay"></strong>
+            <div class="modal-market-links">
+              <a id="linkLiga" href="#" target="_blank" rel="noopener noreferrer" class="market-link">LigaPokémon ↗</a>
+              <a id="linkMyp" href="#" target="_blank" rel="noopener noreferrer" class="market-link">MYP Cards ↗</a>
+            </div>
+          </div>
+
+          <div class="detail-grid" id="modalSpecs"></div>
+
+          <div class="attacks-section" id="modalAbilities"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
