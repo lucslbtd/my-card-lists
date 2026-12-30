@@ -76,28 +76,6 @@ const WISHLIST_CARDS = [
     tags: [{ label: "PT-BR", className: "badge-lang" }],
     ligaUrl: "https://www.ligapokemon.com.br/?view=cards/search&card=Drowzee%20210%2F198"
   },
-  {
-    id: "moltres-rocket-229",
-    name: "Moltres ex da Equipe Rocket",
-    setName: "Escarlate e Violeta — Rivais Predestinados",
-    setCode: "DRI PT",
-    number: "229/182",
-    image: "assets/cards/moltres-rocket-229.png",
-    glow: "rgba(239, 68, 68, 0.62)",
-    tags: [{ label: "PT-BR", className: "badge-lang" }],
-    ligaUrl: "https://www.ligapokemon.com.br/?view=cards/search&card=Moltres%20ex%20da%20Equipe%20Rocket%20229%2F182"
-  },
-  {
-    id: "mega-latias-ex-181",
-    name: "Mega Latias ex",
-    setName: "Megaevolução",
-    setCode: "MEG PT",
-    number: "181/132",
-    image: "assets/cards/mega-latias-ex-181.png",
-    glow: "rgba(99, 102, 241, 0.6)",
-    tags: [{ label: "PT-BR", className: "badge-lang" }],
-    ligaUrl: "https://www.ligapokemon.com.br/?view=cards/search&card=Mega%20Latias%20ex%20181%2F132"
-  }
 ];
 
 const TRADE_CARDS = [
