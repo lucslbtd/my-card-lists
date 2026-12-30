@@ -124,28 +124,6 @@ const TRADE_CARDS = [
     ligaUrl: "https://www.ligapokemon.com.br/?view=cards/card&card=Pikachu%20ex%20(107%2F%E2%88%9E)&ed=MEP&num=107&srsltid=AY6E961ls80aVAQcScSYOqZzT2gNGsfx3PDYmZtdOdLV-ArIJpbIvxqT"
   },
   {
-    id: "magikarp-classic-30c",
-    name: "Magikarp",
-    setName: "Coleção Clássica de 30 Anos",
-    setCode: "30C-C PT",
-    number: "203/193",
-    image: "assets/cards/magikarp-classic-30c.png",
-    glow: "rgba(249, 115, 22, 0.58)",
-    tags: [{ label: "PT-BR", className: "badge-lang" }],
-    ligaUrl: "https://www.ligapokemon.com.br/?view=cards/card&card=Magikarp%28203%2F30%29&srsltid=AY6E961lo4n2QXLshQI2msawjm2UOCKcL3xrQCO_zl-rb-fDUN9tdcgQ"
-  },
-  {
-    id: "morpeko-ex-117",
-    name: "Morpeko ex",
-    setName: "Megaevolução — Escuridão Absoluta (ME05)",
-    setCode: "PBL PT",
-    number: "117/084",
-    image: "assets/cards/morpeko-ex-117.png",
-    glow: "rgba(244, 63, 94, 0.6)",
-    tags: [{ label: "PT-BR", className: "badge-lang" }],
-    ligaUrl: "https://www.ligapokemon.com.br/?view=cards/card&card=Morpeko+ex%28117%2F084%29&srsltid=AU7gw4UHqeLgFjj32KvPYC9NQph-jxTOa1a6w3vBXud54gR0Es_m6aA6"
-  },
-  {
     id: "barganha-surge-185",
     name: "Barganha do Ten. Surge",
     setName: "Megaevolução",
