@@ -44,17 +44,6 @@ const WISHLIST_CARDS = [
     ligaUrl: "https://www.ligapokemon.com.br/?view=cards/card&card=Mew%20ex%20(053/%E2%88%9E)&ed=SVP&num=053&srsltid=AY6E961ntbROEQ3euxVzCGqsctuySqR5k0q1M1Hf7UVMXqXHhABZ7V93"
   },
   {
-    id: "mewtwo-svp52",
-    name: "Mewtwo",
-    setName: "Escarlate e Violeta — Promo 151",
-    setCode: "SVP PT",
-    number: "SVP 052",
-    image: "assets/cards/mewtwo-svp52.png",
-    glow: "rgba(129, 140, 248, 0.55)",
-    tags: [{ label: "PT-BR", className: "badge-lang" }],
-    ligaUrl: "https://www.ligapokemon.com.br/?view=cards/card&card=Mewtwo%20(052/%E2%88%9E)&ed=SVP&num=052&srsltid=AY6E962DMFBGr7uqqpuDlfwiK6fVz0QEEfU7273-rgNFZJJQtyJbXCVR"
-  },
-  {
     id: "clefairy-lilian-184",
     name: "Clefairy ex da Lílian",
     setName: "Escarlate e Violeta — Amigos de Jornada",
